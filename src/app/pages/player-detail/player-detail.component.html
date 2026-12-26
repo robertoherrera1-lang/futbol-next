@@ -1,0 +1,9 @@
+<ScrollView><StackLayout class="page" *ngIf="player">
+ <Button text="← VOLVER AL LISTADO" class="back-btn" (tap)="back()"></Button><StackLayout class="detail-hero" [backgroundColor]="player.color"><Label [text]="'#'+player.number" class="detail-number"></Label><Label [text]="player.name" class="detail-name"></Label><Label [text]="player.club" class="detail-club"></Label></StackLayout>
+ <Label text="FICHA DEL JUGADOR" class="section-kicker"></Label><GridLayout columns="*,*" rows="90,90" class="stats-grid">
+ <StackLayout col="0" row="0" class="stat-card"><Label [text]="player.position" class="detail-value"></Label><Label text="Posición" class="stat-label"></Label></StackLayout>
+ <StackLayout col="1" row="0" class="stat-card"><Label [text]="player.country" class="detail-value"></Label><Label text="País" class="stat-label"></Label></StackLayout>
+ <StackLayout col="0" row="1" class="stat-card"><Label [text]="player.rating" class="stat-number"></Label><Label text="Valoración" class="stat-label"></Label></StackLayout>
+ <StackLayout col="1" row="1" class="stat-card"><Label [text]="player.goals" class="stat-number"></Label><Label text="Goles" class="stat-label"></Label></StackLayout></GridLayout>
+ <Label text="Estadísticas ilustrativas para la demostración académica." class="footnote"></Label>
+ </StackLayout><StackLayout class="page" *ngIf="!player"><Label text="No se encontró el jugador." class="page-title"></Label><Button text="Volver" (tap)="back()"></Button></StackLayout></ScrollView>

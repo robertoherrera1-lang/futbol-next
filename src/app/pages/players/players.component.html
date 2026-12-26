@@ -1,0 +1,18 @@
+<ScrollView><StackLayout class="page">
+ <Label text="JUGADORES" class="page-title"></Label><Label text="Busca talento por nombre, club o posición." class="page-subtitle"></Label>
+ <TextField hint="Buscar jugador o equipo..." [(ngModel)]="searchText" class="search-input"></TextField>
+ <Label [text]="'RESULTADOS: '+filteredPlayers.length" class="section-kicker"></Label>
+ <PullToRefresh (refresh)="onPullToRefresh($event)">
+  <ListView [items]="filteredPlayers" separatorColor="transparent" class="players-list">
+   <ng-template let-player="item">
+    <FlexboxLayout class="player-card" flexDirection="row" alignItems="center" (tap)="openPlayer(player)" (doubleTap)="onDoubleTap(player,$event)">
+     <StackLayout class="player-avatar" [backgroundColor]="player.color"><Label [text]="player.number" class="player-number"></Label></StackLayout>
+     <StackLayout class="player-info" flexGrow="1"><Label [text]="player.name" class="player-name"></Label><Label [text]="player.club+' • '+player.position" class="player-meta"></Label><Label [text]="'VALORACIÓN '+player.rating+' | GOLES '+player.goals" class="player-stats"></Label></StackLayout>
+     <StackLayout class="card-actions"><Label [text]="player.favorite?'★':'☆'" class="star-button" (tap)="toggleFavorite(player)"></Label><Label text="⋯" class="more-button" (tap)="changePosition(player)"></Label></StackLayout>
+    </FlexboxLayout>
+   </ng-template>
+  </ListView>
+ </PullToRefresh>
+ <StackLayout class="form-card"><Label text="FORMULARIO DE CONTACTO DEMO" class="section-kicker"></Label><TextField hint="Correo electrónico (opcional)" [(ngModel)]="email" appValidEmail class="search-input"></TextField><Button text="VALIDAR CORREO" class="secondary-btn" (tap)="sendSearch()"></Button></StackLayout>
+ <Label text="Desliza hacia abajo para agregar jugadores. Doble toque en una tarjeta para marcar favorito." class="footnote"></Label>
+</StackLayout></ScrollView>

@@ -1,0 +1,1 @@
+export interface Player {id:number;name:string;club:string;position:string;number:number;country:string;rating:number;goals:number;color:string;favorite:boolean;}

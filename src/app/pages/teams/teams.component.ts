@@ -1,0 +1,2 @@
+import {Component} from '@angular/core';@Component({selector:'ns-teams',templateUrl:'./teams.component.html'})
+export class TeamsComponent{teams=[{name:'Atlético Norte',city:'Monterrey',color:'#167a55',founded:'2004'},{name:'Capital FC',city:'Ciudad de México',color:'#2456a6',founded:'1998'},{name:'Real Bahía',city:'Veracruz',color:'#b17b22',founded:'2011'},{name:'Unión Verde',city:'Guadalajara',color:'#7541a5',founded:'2007'}];}

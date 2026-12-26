@@ -1,0 +1,3 @@
+<ScrollView><StackLayout class="page"><Label text="CLUBES" class="page-title"></Label><Label text="Equipos de nuestra liga demostrativa." class="page-subtitle"></Label>
+ <ListView [items]="teams" separatorColor="transparent"><ng-template let-team="item"><FlexboxLayout class="player-card" alignItems="center"><StackLayout class="team-crest" [backgroundColor]="team.color"><Label text="⚽" class="crest-text"></Label></StackLayout><StackLayout flexGrow="1"><Label [text]="team.name" class="player-name"></Label><Label [text]="team.city+' • Fundado en '+team.founded" class="player-meta"></Label></StackLayout></FlexboxLayout></ng-template></ListView>
+ <Label text="Clubes ficticios creados para el proyecto." class="footnote"></Label></StackLayout></ScrollView>

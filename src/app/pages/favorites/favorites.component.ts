@@ -1,0 +1,1 @@
+import {Component} from '@angular/core';import {FootballService} from '../../services/football.service';@Component({selector:'ns-favorites',templateUrl:'./favorites.component.html'})export class FavoritesComponent{constructor(public football:FootballService){}}

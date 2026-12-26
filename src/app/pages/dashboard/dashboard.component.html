@@ -1,0 +1,12 @@
+<ScrollView><StackLayout class="page">
+ <StackLayout class="hero"><Label text="EL FÚTBOL SE VIVE AQUÍ" class="eyebrow"></Label><Label text="Tu espacio. Tu pasión. Tu equipo." class="hero-title"></Label><Label text="Explora jugadores, descubre clubes y arma tu lista de favoritos." class="hero-copy"></Label><Button text="EXPLORAR JUGADORES →" class="primary-btn" (tap)="open('/players')"></Button></StackLayout>
+ <Label text="TU PANEL DE JUEGO" class="section-kicker"></Label>
+ <GridLayout columns="*,*" rows="100,100" class="stats-grid">
+  <StackLayout col="0" row="0" class="stat-card"><Label [text]="football.players.length" class="stat-number"></Label><Label text="Jugadores" class="stat-label"></Label></StackLayout>
+  <StackLayout col="1" row="0" class="stat-card"><Label [text]="football.getFavorites().length" class="stat-number"></Label><Label text="Favoritos" class="stat-label"></Label></StackLayout>
+  <StackLayout col="0" row="1" class="stat-card"><Label text="04" class="stat-number"></Label><Label text="Posiciones" class="stat-label"></Label></StackLayout>
+  <StackLayout col="1" row="1" class="stat-card"><Label text="100%" class="stat-number"></Label><Label text="Pasión" class="stat-label"></Label></StackLayout>
+ </GridLayout>
+ <Button text="⚽  Ver jugadores" class="secondary-btn" (tap)="open('/players')"></Button><Button text="🏆  Explorar equipos" class="secondary-btn" (tap)="open('/teams')"></Button><Button text="★  Mis favoritos" class="secondary-btn" (tap)="open('/favorites')"></Button>
+ <Label text="Datos demostrativos con fines académicos." class="footnote"></Label>
+</StackLayout></ScrollView>

@@ -1,0 +1,1 @@
+{"compilerOptions":{"module":"esnext","target":"es2020","moduleResolution":"node","experimentalDecorators":true,"emitDecoratorMetadata":true,"skipLibCheck":true,"strict":false,"noEmit":true,"lib":["es2020","dom"]},"include":["src/**/*.ts"]}

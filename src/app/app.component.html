@@ -1,0 +1,10 @@
+<GridLayout rows="auto,*" class="app-shell">
+ <StackLayout row="0" class="topbar">
+  <FlexboxLayout justifyContent="space-between"><Label text="⚽ FÚTBOL HUB" class="brand"></Label><Label text="TEMPORADA DEMO" class="top-tag"></Label></FlexboxLayout>
+  <ScrollView orientation="horizontal"><StackLayout orientation="horizontal">
+   <Label text="Inicio" class="nav-item" (tap)="go('/')"></Label><Label text="Jugadores" class="nav-item" (tap)="go('/players')"></Label>
+   <Label text="Equipos" class="nav-item" (tap)="go('/teams')"></Label><Label text="Favoritos" class="nav-item" (tap)="go('/favorites')"></Label><Label text="Acerca" class="nav-item" (tap)="go('/about')"></Label>
+  </StackLayout></ScrollView>
+ </StackLayout>
+ <page-router-outlet row="1"></page-router-outlet>
+</GridLayout>

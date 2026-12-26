@@ -1,0 +1,12 @@
+{
+  "name":"futbol-hub","version":"1.0.0","description":"Proyecto académico Fútbol Hub con NativeScript y Angular",
+  "main":"src/main.ts",
+  "dependencies":{
+    "@angular/animations":"^20.0.0","@angular/common":"^20.0.0","@angular/compiler":"^20.0.0",
+    "@angular/core":"^20.0.0","@angular/forms":"^20.0.0","@angular/platform-browser":"^20.0.0",
+    "@nativescript/angular":"^20.0.0","@nativescript/core":"^9.2.0",
+    "@nativescript-community/ui-pulltorefresh":"^3.0.0","nativescript-toast":"^2.0.0",
+    "rxjs":"~7.8.2","zone.js":"~0.15.1"
+  },
+  "devDependencies":{"@nativescript/webpack":"^5.0.22"}
+}

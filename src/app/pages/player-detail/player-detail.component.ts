@@ -1,0 +1,3 @@
+import {Component,OnInit} from '@angular/core';import {ActivatedRoute} from '@angular/router';import {RouterExtensions} from '@nativescript/angular';import {FootballService} from '../../services/football.service';import {Player} from '../../models/player.model';
+@Component({selector:'ns-player-detail',templateUrl:'./player-detail.component.html'})
+export class PlayerDetailComponent implements OnInit{player?:Player;constructor(private route:ActivatedRoute,public football:FootballService,private router:RouterExtensions){}ngOnInit(){this.player=this.football.getPlayer(Number(this.route.snapshot.params['id']));}back(){this.router.back();}}
